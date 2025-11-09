@@ -6,3 +6,5 @@
 [Historias de Usuario](3.-Historias-de-Usuario)
 
 [Vistas de Diseño](4.-Vistas-de-diseño)
+
+[Escenarios de Calidad](5.-Escenarios-de-Calidad)
