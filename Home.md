@@ -9,4 +9,4 @@
 
 [Vistas de Diseño](5.-Vistas-de-diseño)
 
-[6. User History Map (USM)](6.-User-History-Map-(USM))
+[User History Map (USM)](6.-User-History-Map-(USM))
