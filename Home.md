@@ -10,3 +10,5 @@
 [Vistas de Diseño](5.-Vistas-de-diseño)
 
 [User History Map (USM)](6.-User-History-Map-(USM))
+
+[Enlace video exposición](7.-Enlace-video)
